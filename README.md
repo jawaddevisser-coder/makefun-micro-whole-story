@@ -7,8 +7,8 @@ A small program that writes one line holding a complete tiny story to
 > night he forgot, the ship that wrecked was bringing his son home.
 
 [![make.fun](https://make.fun/badge/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
-[![rank](https://make.fun/badge/jawaddevisser-coder/makefun-micro-whole-story/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
-[![reward](https://make.fun/badge/jawaddevisser-coder/makefun-micro-whole-story/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
+[![rank](https://make.fun/badge/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a/jawaddevisser-coder/makefun-micro-whole-story/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
+[![reward](https://make.fun/badge/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a/jawaddevisser-coder/makefun-micro-whole-story/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
 
 Bounty: [One Line, One Whole Story — $2](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
 
